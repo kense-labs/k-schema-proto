@@ -1,0 +1,8 @@
+{
+  "scope": "单条 message、普通和 optional 字段、字段编号与名称去重。最多 64 字段，不解析 import、嵌套定义和注释。",
+  "domain": "编号零、保留区间、最大值、越界和重复字段。",
+  "mutant": [
+    "        if !found || !has || !number || n < 1 || n > 536870911 || (n >= 19000 && n <= 19999) || kind.len > 63 || trim(name).len == 0 || trim(name).len > 63 || m.n >= 64 { return false; }",
+    "        if !found || !has || !number || n < 1 || n > 536870911 || (n > 19000 && n <= 19999) || kind.len > 63 || trim(name).len == 0 || trim(name).len > 63 || m.n >= 64 { return false; }"
+  ]
+}
